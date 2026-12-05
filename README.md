@@ -1,29 +1,52 @@
 # KSPedia for JNSQ
 
-*KSPedia for JNSQ* adds in-game reference pages for the JNSQ planet pack to the KSPedia, so you can plan your missions without leaving the game.
+*KSPedia for JNSQ* adds in-game reference pages for the JNSQ planet pack to the KSPedia, so you can plan your missions without leaving the game: Delta-V figures, antenna ranges and a wiki page for every body are one click away, in the VAB, at the space center or in flight.
 
-It includes:
-- A complete **Delta-V Map** for the rescaled JNSQ system
-- **Antenna Distances** based on OhioBob’s data, adapted for KSPedia
-- A **Planet Wiki** inspired by the original work of jandcando, with a page for every body
+<p align="center">
+  <img src="docs/images/planet-wiki.jpg" alt="Planet Wiki for JNSQ, home page" width="720">
+</p>
 
 Discussion and support: [forum thread](https://forum.kerbalspaceprogram.com/topic/229323-kspedia-112-kspedia-for-jnsqgep-delta-v-map-planetwiki/).
+
+## What's inside
+
+| Delta-V Map | Antenna Ranges | Planet Wiki |
+|:---:|:---:|:---:|
+| [![Delta-V Map](docs/images/delta-v-map.jpg)](docs/images/delta-v-map.jpg) | [![Antenna Ranges](docs/images/antenna-ranges.jpg)](docs/images/antenna-ranges.jpg) | [![Planet Wiki page of Kerbin](docs/images/wiki-kerbin.jpg)](docs/images/wiki-kerbin.jpg) |
+| The official JNSQ protractor-style map: ejection, plane change and orbit insertion for every planet, ascent and descent for every moon. | When each antenna reaches each body, for every DSN level, on a log scale of the distance from Kerbin. Based on OhioBob’s chart. | One page per body, inspired by jandcando’s Planetary Wiki. |
+
+Each **Planet Wiki** page gathers what you need before a mission:
+
+- **Science:** the multiplier of every situation (Landed, Flying Low/High, Space Low/High), so you know where an experiment pays most;
+- **Situation boundaries:** the altitudes that separate Flying Low from Flying High and Space Low from Space High, the top of the atmosphere and the sphere of influence;
+- **Orbit and transfer:** orbital period and inclination, synchronous orbit altitude, Δv to escape or to get there, transfer phase angle;
+- **Surface:** gravity, Δv to take off, sidereal day, solar panel efficiency, number of biomes, lowest and highest points.
+
+No more guessing atmospheric limits or digging through configs: Duna’s upper edge, Kerbin’s thresholds and many other details are available directly in the game.
 
 ## Two packages: pick one
 
 | Package | For | Contents |
 |---|---|---|
-| **KSPedia for JNSQ** | JNSQ alone | Delta-V Map, Antenna Range, Planet Wiki of the Kerbol system |
-| **KSPedia for JNSQ+GEP** | JNSQ with GEP (Grannus Expansion Pack) | Everything above, plus the Grannus Delta-V Map, the Antenna Range chart including Grannus and the Planet Wiki pages of the GEP bodies |
+| **KSPedia for JNSQ** | JNSQ alone | Delta-V Map, Antenna Ranges, Planet Wiki of the Kerbol system (Kerbol, 11 planets and their moons) |
+| **KSPedia for JNSQ+GEP** | JNSQ with GEP (Grannus Expansion Pack) | Everything above, plus the Grannus Delta-V Map, the Antenna Ranges chart extended to Grannus and the Planet Wiki pages of the GEP bodies |
 
 Both packages install into the same `GameData/JNSQ_KSPedia` folder. **Install only one of them**: using both at the same time is not supported.
+
+### The GEP package
+
+| Grannus Delta-V Map | Antenna Ranges with Grannus |
+|:---:|:---:|
+| [![Grannus Delta-V Map](docs/images/delta-v-map-grannus.jpg)](docs/images/delta-v-map-grannus.jpg) | [![Antenna Ranges with Grannus](docs/images/antenna-ranges-gep.jpg)](docs/images/antenna-ranges-gep.jpg) |
+
+The Planet Wiki adds Grannus, Taranis, Toutatis, Nodens (with Belisama), Sucellus (with Caireen), Sirona (with Airmed, Borvo and Damona), Epona (with Rosmerta and RAB-58E) and Cernunnos.
 
 ## Installation
 
 1. Download the package you need from the [latest release](https://github.com/Rjoande/KSPedia-for-JNSQ/releases/latest).
 2. Remove any previous `JNSQ_KSPedia.ksp` or `JNSQ-GEP_KSPedia.ksp` file and any existing `JNSQ_KSPedia` folder from your `GameData` directory.
 3. Drop the new `JNSQ_KSPedia` folder into your `GameData` directory.
-4. Launch the game: the pages appear in the KSPedia under **Delta-V Map** and **Planet Wiki**.
+4. Launch the game and open the KSPedia: the pages are under **Delta-V Map** and **Planet Wiki**.
 
 No plugins and no ModuleManager patches: each package is a single KSPedia asset bundle (`jnsq.ksp` or `gep.ksp`).
 
@@ -35,13 +58,14 @@ Tested on **KSP 1.12.x** with **JNSQ 0.10+** (and GEP for the JNSQ+GEP package).
 Release/JNSQ/GameData/JNSQ_KSPedia/   jnsq.ksp + README.txt   (the "KSPedia for JNSQ" package)
 Release/GEP/GameData/JNSQ_KSPedia/    gep.ksp  + README.txt   (the "KSPedia for JNSQ+GEP" package)
 UnityProject/                         Unity project that builds both bundles
+docs/images/                          images of this README
 ```
 
 ## Building from source
 
 The bundles are built with **Unity 2019.4.41f2** and Squad's PartTools for KSP 1.12.
 
-1. Clone the repository with Git LFS enabled (`git lfs install` first): the page images in `Assets/slides` are stored with LFS.
+1. Clone the repository with Git LFS enabled (`git lfs install` first): the page images in `UnityProject/Assets/slides` and the bundles are stored with LFS.
 2. Open `UnityProject` with Unity 2019.4.41f2.
 3. Import the third-party packages, which are not included in this repository:
    - **PartTools for KSP 1.12** (`PartTools_PackageForModders.unitypackage`): provides `Assets/PartTools`, `Assets/Plugins/KSPAssets` and `Assets/SquadCore`;
@@ -57,6 +81,7 @@ The bundles are built with **Unity 2019.4.41f2** and Squad's PartTools for KSP 1
 [CC0 1.0 Universal](LICENSE)
 
 Credits to:
-- jandcando (original Planet Wiki)
-- OhioBob (original antenna distances)
+- jandcando (original Planetary Wiki)
+- OhioBob (original antenna distances, Delta-V map concept and calculations, GEP)
+- JadeOfMaar (Delta-V map artwork)
 - Team Galileo for JNSQ and GEP
