@@ -3,10 +3,9 @@
 /notes/
 /_legacy/
 
-# Build output and packages: distributed as release assets only
-*.ksp
-*.zip
+# Build output (the bundles are tracked in Release/*/GameData) and release zips
 /UnityProject/AssetBundles/
+*.zip
 
 # Third-party assets: import them from their .unitypackage (see README)
 /UnityProject/Assets/PartTools/
