@@ -24,6 +24,8 @@ Each **Planet Wiki** page gathers what you need before a mission:
 
 No more guessing atmospheric limits or digging through configs: Duna’s upper edge, Kerbin’s thresholds and many other details are available directly in the game.
 
+> **Scale.** All figures are for JNSQ’s **2.7x** scale of the stock system. The GEP figures assume GEP’s own JNSQ rescale (the `GEP_Rescale` configs shipped with GEP, which enlarge the GEP bodies **2.5x**).
+
 ## Two packages: pick one
 
 | Package | For | Contents |
@@ -59,6 +61,7 @@ Release/JNSQ/GameData/JNSQ_KSPedia/   jnsq.ksp + README.txt   (the "KSPedia for 
 Release/GEP/GameData/JNSQ_KSPedia/    gep.ksp  + README.txt   (the "KSPedia for JNSQ+GEP" package)
 UnityProject/                         Unity project that builds both bundles
 docs/images/                          images of this README
+sources/                              data tables and vector sources of the pages
 ```
 
 ## Building from source
@@ -78,10 +81,23 @@ The bundles are built with **Unity 2019.4.41f2** and Squad's PartTools for KSP 1
 
 ## License
 
-[CC0 1.0 Universal](LICENSE)
+KSPedia for JNSQ is released under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International](LICENSE) license (CC BY-NC-ND 4.0), the same family of licenses as the planet packs it documents. You may share the packages and the contents of this repository, with credit, for non-commercial purposes only; you may not distribute modified versions.
+
+Some page content is derived from third-party material, which remains under its authors' licenses:
+
+| Material | Source | License |
+|---|---|---|
+| JNSQ Delta-V map | JNSQ (concept and calculations by OhioBob, artwork by JadeOfMaar) | [CC BY-NC-ND 3.0](https://creativecommons.org/licenses/by-nc-nd/3.0/) |
+| Antenna Ranges charts | Adapted from OhioBob’s chart included in JNSQ | [CC BY-NC-ND 3.0](https://creativecommons.org/licenses/by-nc-nd/3.0/) |
+| Grannus Delta-V map | GEP (by OhioBob), adapted for the JNSQ rescale | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
+| Planet images and body data | JNSQ and GEP | CC BY-NC-ND 3.0 (JNSQ), CC BY-NC-ND 4.0 (GEP) |
+
+OhioBob was reached upon the first release and had no objection to the adapted charts and maps.
+
+Versions up to 1.1.1 were released under CC0 1.0; later versions are released under CC BY-NC-ND 4.0.
 
 Credits to:
-- jandcando (original Planetary Wiki)
+- jandcando (original Planetary Wiki, which inspired the Planet Wiki)
 - OhioBob (original antenna distances, Delta-V map concept and calculations, GEP)
 - JadeOfMaar (Delta-V map artwork)
 - Team Galileo for JNSQ and GEP
