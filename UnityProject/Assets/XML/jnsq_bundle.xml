@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<KSPBundleDefinition xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" UrlName="jnsq" Name="jnsq" CreatedTime="-8584051059953773898" AutoLoad="false">
+  <Author />
+  <Info />
+  <Assets>
+    <Asset Name="DV00Map" Path="Assets/_JNSQ/DV00Map.prefab" Type="GameObject" Url="_JNSQ/DV00Map" AutoLoad="false" />
+    <Asset Name="DV01Antenna" Path="Assets/_JNSQ/DV01Antenna.prefab" Type="GameObject" Url="_JNSQ/DV01Antenna" AutoLoad="false" />
+    <Asset Name="Notes" Path="Assets/_JNSQ/Notes.prefab" Type="GameObject" Url="_JNSQ/Notes" AutoLoad="false" />
+    <Asset Name="Wiki00" Path="Assets/_JNSQ/Wiki00.prefab" Type="GameObject" Url="_JNSQ/Wiki00" AutoLoad="false" />
+    <Asset Name="Wiki01Kerbol" Path="Assets/_JNSQ/Wiki01Kerbol.prefab" Type="GameObject" Url="_JNSQ/Wiki01Kerbol" AutoLoad="false" />
+    <Asset Name="Wiki02Moho" Path="Assets/_JNSQ/Wiki02Moho.prefab" Type="GameObject" Url="_JNSQ/Wiki02Moho" AutoLoad="false" />
+    <Asset Name="Wiki03Eve" Path="Assets/_JNSQ/Wiki03Eve.prefab" Type="GameObject" Url="_JNSQ/Wiki03Eve" AutoLoad="false" />
+    <Asset Name="Wiki04Gilly" Path="Assets/_JNSQ/Wiki04Gilly.prefab" Type="GameObject" Url="_JNSQ/Wiki04Gilly" AutoLoad="false" />
+    <Asset Name="Wiki05Kerbin" Path="Assets/_JNSQ/Wiki05Kerbin.prefab" Type="GameObject" Url="_JNSQ/Wiki05Kerbin" AutoLoad="false" />
+    <Asset Name="Wiki06Mun" Path="Assets/_JNSQ/Wiki06Mun.prefab" Type="GameObject" Url="_JNSQ/Wiki06Mun" AutoLoad="false" />
+    <Asset Name="Wiki07Minmus" Path="Assets/_JNSQ/Wiki07Minmus.prefab" Type="GameObject" Url="_JNSQ/Wiki07Minmus" AutoLoad="false" />
+    <Asset Name="Wiki08Duna" Path="Assets/_JNSQ/Wiki08Duna.prefab" Type="GameObject" Url="_JNSQ/Wiki08Duna" AutoLoad="false" />
+    <Asset Name="Wiki09Ike" Path="Assets/_JNSQ/Wiki09Ike.prefab" Type="GameObject" Url="_JNSQ/Wiki09Ike" AutoLoad="false" />
+    <Asset Name="Wiki10Edna" Path="Assets/_JNSQ/Wiki10Edna.prefab" Type="GameObject" Url="_JNSQ/Wiki10Edna" AutoLoad="false" />
+    <Asset Name="Wiki11Dak" Path="Assets/_JNSQ/Wiki11Dak.prefab" Type="GameObject" Url="_JNSQ/Wiki11Dak" AutoLoad="false" />
+    <Asset Name="Wiki12Dres" Path="Assets/_JNSQ/Wiki12Dres.prefab" Type="GameObject" Url="_JNSQ/Wiki12Dres" AutoLoad="false" />
+    <Asset Name="Wiki13Jool" Path="Assets/_JNSQ/Wiki13Jool.prefab" Type="GameObject" Url="_JNSQ/Wiki13Jool" AutoLoad="false" />
+    <Asset Name="Wiki14Laythe" Path="Assets/_JNSQ/Wiki14Laythe.prefab" Type="GameObject" Url="_JNSQ/Wiki14Laythe" AutoLoad="false" />
+    <Asset Name="Wiki15Vall" Path="Assets/_JNSQ/Wiki15Vall.prefab" Type="GameObject" Url="_JNSQ/Wiki15Vall" AutoLoad="false" />
+    <Asset Name="Wiki16Tylo" Path="Assets/_JNSQ/Wiki16Tylo.prefab" Type="GameObject" Url="_JNSQ/Wiki16Tylo" AutoLoad="false" />
+    <Asset Name="Wiki17Bop" Path="Assets/_JNSQ/Wiki17Bop.prefab" Type="GameObject" Url="_JNSQ/Wiki17Bop" AutoLoad="false" />
+    <Asset Name="Wiki18Pol" Path="Assets/_JNSQ/Wiki18Pol.prefab" Type="GameObject" Url="_JNSQ/Wiki18Pol" AutoLoad="false" />
+    <Asset Name="Wiki19Lindor" Path="Assets/_JNSQ/Wiki19Lindor.prefab" Type="GameObject" Url="_JNSQ/Wiki19Lindor" AutoLoad="false" />
+    <Asset Name="Wiki20Krel" Path="Assets/_JNSQ/Wiki20Krel.prefab" Type="GameObject" Url="_JNSQ/Wiki20Krel" AutoLoad="false" />
+    <Asset Name="Wiki21Aden" Path="Assets/_JNSQ/Wiki21Aden.prefab" Type="GameObject" Url="_JNSQ/Wiki21Aden" AutoLoad="false" />
+    <Asset Name="Wiki22Huygen" Path="Assets/_JNSQ/Wiki22Huygen.prefab" Type="GameObject" Url="_JNSQ/Wiki22Huygen" AutoLoad="false" />
+    <Asset Name="Wiki23Riga" Path="Assets/_JNSQ/Wiki23Riga.prefab" Type="GameObject" Url="_JNSQ/Wiki23Riga" AutoLoad="false" />
+    <Asset Name="Wiki24Talos" Path="Assets/_JNSQ/Wiki24Talos.prefab" Type="GameObject" Url="_JNSQ/Wiki24Talos" AutoLoad="false" />
+    <Asset Name="Wiki25Eeloo" Path="Assets/_JNSQ/Wiki25Eeloo.prefab" Type="GameObject" Url="_JNSQ/Wiki25Eeloo" AutoLoad="false" />
+    <Asset Name="Wiki26Celes" Path="Assets/_JNSQ/Wiki26Celes.prefab" Type="GameObject" Url="_JNSQ/Wiki26Celes" AutoLoad="false" />
+    <Asset Name="Wiki27Tam" Path="Assets/_JNSQ/Wiki27Tam.prefab" Type="GameObject" Url="_JNSQ/Wiki27Tam" AutoLoad="false" />
+    <Asset Name="Wiki28Hamek" Path="Assets/_JNSQ/Wiki28Hamek.prefab" Type="GameObject" Url="_JNSQ/Wiki28Hamek" AutoLoad="false" />
+    <Asset Name="Wiki29Nara" Path="Assets/_JNSQ/Wiki29Nara.prefab" Type="GameObject" Url="_JNSQ/Wiki29Nara" AutoLoad="false" />
+    <Asset Name="Wiki30Amos" Path="Assets/_JNSQ/Wiki30Amos.prefab" Type="GameObject" Url="_JNSQ/Wiki30Amos" AutoLoad="false" />
+    <Asset Name="Wiki31Enon" Path="Assets/_JNSQ/Wiki31Enon.prefab" Type="GameObject" Url="_JNSQ/Wiki31Enon" AutoLoad="false" />
+    <Asset Name="Wiki32Prax" Path="Assets/_JNSQ/Wiki32Prax.prefab" Type="GameObject" Url="_JNSQ/Wiki32Prax" AutoLoad="false" />
+    <Asset Name="jnsq_kspedia" Path="Assets/XML/jnsq_kspedia.xml" Type="TextAsset" Url="XML/jnsq_kspedia" AutoLoad="false" />
+  </Assets>
+  <Dependencies>
+    <Dependency>squadcore</Dependency>
+  </Dependencies>
+</KSPBundleDefinition>

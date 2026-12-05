@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<KSPBundleDefinition xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" UrlName="gep" Name="gep" CreatedTime="-8584051059960689762" AutoLoad="false">
+  <Author />
+  <Info />
+  <Assets>
+    <Asset Name="DV00Map" Path="Assets/_JNSQ-GEP/DV00Map.prefab" Type="GameObject" Url="_JNSQ-GEP/DV00Map" AutoLoad="false" />
+    <Asset Name="DV00MapGEP" Path="Assets/_JNSQ-GEP/DV00MapGEP.prefab" Type="GameObject" Url="_JNSQ-GEP/DV00MapGEP" AutoLoad="false" />
+    <Asset Name="DV01AntennaGEP" Path="Assets/_JNSQ-GEP/DV01AntennaGEP.prefab" Type="GameObject" Url="_JNSQ-GEP/DV01AntennaGEP" AutoLoad="false" />
+    <Asset Name="NotesGEP" Path="Assets/_JNSQ-GEP/NotesGEP.prefab" Type="GameObject" Url="_JNSQ-GEP/NotesGEP" AutoLoad="false" />
+    <Asset Name="Wiki00GEP" Path="Assets/_JNSQ-GEP/Wiki00GEP.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki00GEP" AutoLoad="false" />
+    <Asset Name="Wiki01Kerbol" Path="Assets/_JNSQ-GEP/Wiki01Kerbol.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki01Kerbol" AutoLoad="false" />
+    <Asset Name="Wiki02Moho" Path="Assets/_JNSQ-GEP/Wiki02Moho.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki02Moho" AutoLoad="false" />
+    <Asset Name="Wiki03Eve" Path="Assets/_JNSQ-GEP/Wiki03Eve.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki03Eve" AutoLoad="false" />
+    <Asset Name="Wiki04Gilly" Path="Assets/_JNSQ-GEP/Wiki04Gilly.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki04Gilly" AutoLoad="false" />
+    <Asset Name="Wiki05Kerbin" Path="Assets/_JNSQ-GEP/Wiki05Kerbin.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki05Kerbin" AutoLoad="false" />
+    <Asset Name="Wiki06Mun" Path="Assets/_JNSQ-GEP/Wiki06Mun.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki06Mun" AutoLoad="false" />
+    <Asset Name="Wiki07Minmus" Path="Assets/_JNSQ-GEP/Wiki07Minmus.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki07Minmus" AutoLoad="false" />
+    <Asset Name="Wiki08Duna" Path="Assets/_JNSQ-GEP/Wiki08Duna.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki08Duna" AutoLoad="false" />
+    <Asset Name="Wiki09Ike" Path="Assets/_JNSQ-GEP/Wiki09Ike.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki09Ike" AutoLoad="false" />
+    <Asset Name="Wiki10Edna" Path="Assets/_JNSQ-GEP/Wiki10Edna.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki10Edna" AutoLoad="false" />
+    <Asset Name="Wiki11Dak" Path="Assets/_JNSQ-GEP/Wiki11Dak.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki11Dak" AutoLoad="false" />
+    <Asset Name="Wiki12Dres" Path="Assets/_JNSQ-GEP/Wiki12Dres.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki12Dres" AutoLoad="false" />
+    <Asset Name="Wiki13Jool" Path="Assets/_JNSQ-GEP/Wiki13Jool.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki13Jool" AutoLoad="false" />
+    <Asset Name="Wiki14Laythe" Path="Assets/_JNSQ-GEP/Wiki14Laythe.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki14Laythe" AutoLoad="false" />
+    <Asset Name="Wiki15Vall" Path="Assets/_JNSQ-GEP/Wiki15Vall.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki15Vall" AutoLoad="false" />
+    <Asset Name="Wiki16Tylo" Path="Assets/_JNSQ-GEP/Wiki16Tylo.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki16Tylo" AutoLoad="false" />
+    <Asset Name="Wiki17Bop" Path="Assets/_JNSQ-GEP/Wiki17Bop.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki17Bop" AutoLoad="false" />
+    <Asset Name="Wiki18Pol" Path="Assets/_JNSQ-GEP/Wiki18Pol.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki18Pol" AutoLoad="false" />
+    <Asset Name="Wiki19Lindor" Path="Assets/_JNSQ-GEP/Wiki19Lindor.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki19Lindor" AutoLoad="false" />
+    <Asset Name="Wiki20Krel" Path="Assets/_JNSQ-GEP/Wiki20Krel.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki20Krel" AutoLoad="false" />
+    <Asset Name="Wiki21Aden" Path="Assets/_JNSQ-GEP/Wiki21Aden.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki21Aden" AutoLoad="false" />
+    <Asset Name="Wiki22Huygen" Path="Assets/_JNSQ-GEP/Wiki22Huygen.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki22Huygen" AutoLoad="false" />
+    <Asset Name="Wiki23Riga" Path="Assets/_JNSQ-GEP/Wiki23Riga.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki23Riga" AutoLoad="false" />
+    <Asset Name="Wiki24Talos" Path="Assets/_JNSQ-GEP/Wiki24Talos.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki24Talos" AutoLoad="false" />
+    <Asset Name="Wiki25Eeloo" Path="Assets/_JNSQ-GEP/Wiki25Eeloo.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki25Eeloo" AutoLoad="false" />
+    <Asset Name="Wiki26Celes" Path="Assets/_JNSQ-GEP/Wiki26Celes.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki26Celes" AutoLoad="false" />
+    <Asset Name="Wiki27Tam" Path="Assets/_JNSQ-GEP/Wiki27Tam.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki27Tam" AutoLoad="false" />
+    <Asset Name="Wiki28Hamek" Path="Assets/_JNSQ-GEP/Wiki28Hamek.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki28Hamek" AutoLoad="false" />
+    <Asset Name="Wiki29Nara" Path="Assets/_JNSQ-GEP/Wiki29Nara.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki29Nara" AutoLoad="false" />
+    <Asset Name="Wiki30Amos" Path="Assets/_JNSQ-GEP/Wiki30Amos.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki30Amos" AutoLoad="false" />
+    <Asset Name="Wiki31Enon" Path="Assets/_JNSQ-GEP/Wiki31Enon.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki31Enon" AutoLoad="false" />
+    <Asset Name="Wiki32Prax" Path="Assets/_JNSQ-GEP/Wiki32Prax.prefab" Type="GameObject" Url="_JNSQ-GEP/Wiki32Prax" AutoLoad="false" />
+    <Asset Name="WikiGEP01Grannus" Path="Assets/_JNSQ-GEP/WikiGEP01Grannus.prefab" Type="GameObject" Url="_JNSQ-GEP/WikiGEP01Grannus" AutoLoad="false" />
+    <Asset Name="WikiGEP02Taranis" Path="Assets/_JNSQ-GEP/WikiGEP02Taranis.prefab" Type="GameObject" Url="_JNSQ-GEP/WikiGEP02Taranis" AutoLoad="false" />
+    <Asset Name="WikiGEP03Toutatis" Path="Assets/_JNSQ-GEP/WikiGEP03Toutatis.prefab" Type="GameObject" Url="_JNSQ-GEP/WikiGEP03Toutatis" AutoLoad="false" />
+    <Asset Name="WikiGEP04Nodens" Path="Assets/_JNSQ-GEP/WikiGEP04Nodens.prefab" Type="GameObject" Url="_JNSQ-GEP/WikiGEP04Nodens" AutoLoad="false" />
+    <Asset Name="WikiGEP05Belisama" Path="Assets/_JNSQ-GEP/WikiGEP05Belisama.prefab" Type="GameObject" Url="_JNSQ-GEP/WikiGEP05Belisama" AutoLoad="false" />
+    <Asset Name="WikiGEP06Sucellus" Path="Assets/_JNSQ-GEP/WikiGEP06Sucellus.prefab" Type="GameObject" Url="_JNSQ-GEP/WikiGEP06Sucellus" AutoLoad="false" />
+    <Asset Name="WikiGEP07Caireen" Path="Assets/_JNSQ-GEP/WikiGEP07Caireen.prefab" Type="GameObject" Url="_JNSQ-GEP/WikiGEP07Caireen" AutoLoad="false" />
+    <Asset Name="WikiGEP08Sirona" Path="Assets/_JNSQ-GEP/WikiGEP08Sirona.prefab" Type="GameObject" Url="_JNSQ-GEP/WikiGEP08Sirona" AutoLoad="false" />
+    <Asset Name="WikiGEP09Airmed" Path="Assets/_JNSQ-GEP/WikiGEP09Airmed.prefab" Type="GameObject" Url="_JNSQ-GEP/WikiGEP09Airmed" AutoLoad="false" />
+    <Asset Name="WikiGEP10Borvo" Path="Assets/_JNSQ-GEP/WikiGEP10Borvo.prefab" Type="GameObject" Url="_JNSQ-GEP/WikiGEP10Borvo" AutoLoad="false" />
+    <Asset Name="WikiGEP11Damona" Path="Assets/_JNSQ-GEP/WikiGEP11Damona.prefab" Type="GameObject" Url="_JNSQ-GEP/WikiGEP11Damona" AutoLoad="false" />
+    <Asset Name="WikiGEP12Epona" Path="Assets/_JNSQ-GEP/WikiGEP12Epona.prefab" Type="GameObject" Url="_JNSQ-GEP/WikiGEP12Epona" AutoLoad="false" />
+    <Asset Name="WikiGEP13Rosmerta" Path="Assets/_JNSQ-GEP/WikiGEP13Rosmerta.prefab" Type="GameObject" Url="_JNSQ-GEP/WikiGEP13Rosmerta" AutoLoad="false" />
+    <Asset Name="WikiGEP14RAB158E" Path="Assets/_JNSQ-GEP/WikiGEP14RAB158E.prefab" Type="GameObject" Url="_JNSQ-GEP/WikiGEP14RAB158E" AutoLoad="false" />
+    <Asset Name="WikiGEP15Cernunnos" Path="Assets/_JNSQ-GEP/WikiGEP15Cernunnos.prefab" Type="GameObject" Url="_JNSQ-GEP/WikiGEP15Cernunnos" AutoLoad="false" />
+    <Asset Name="gep_kspedia" Path="Assets/XML/gep_kspedia.xml" Type="TextAsset" Url="XML/gep_kspedia" AutoLoad="false" />
+  </Assets>
+  <Dependencies>
+    <Dependency>jnsq</Dependency>
+    <Dependency>squadcore</Dependency>
+  </Dependencies>
+</KSPBundleDefinition>

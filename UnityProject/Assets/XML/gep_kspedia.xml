@@ -1,0 +1,610 @@
+<?xml version="1.0" encoding="utf-8"?>
+<KSPedia xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Name="gep" CreatedTime="-8584051060069580351">
+  <Categories>
+    <Category Name="DeltaVMap">
+      <Title>Delta-V Map</Title>
+      <TitleScreen>DV00Map</TitleScreen>
+      <Screens>
+        <Screen>DV00MapGEP</Screen>
+      </Screens>
+      <Subcategories>
+        <Subcategory Name="AntennaRange">
+          <Title>Antenna Range</Title>
+          <TitleScreen>DV01AntennaGEP</TitleScreen>
+          <Screens />
+          <Subcategories />
+        </Subcategory>
+      </Subcategories>
+    </Category>
+    <Category Name="PlanetWiki">
+      <Title>Planet Wiki</Title>
+      <TitleScreen>Wiki00GEP</TitleScreen>
+      <Screens />
+      <Subcategories>
+        <Subcategory Name="Notes">
+          <Title>Notes</Title>
+          <TitleScreen>NotesGEP</TitleScreen>
+          <Screens />
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Kerbol">
+          <Title>Kerbol</Title>
+          <TitleScreen>Wiki01Kerbol</TitleScreen>
+          <Screens />
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Moho">
+          <Title>Moho</Title>
+          <TitleScreen>Wiki02Moho</TitleScreen>
+          <Screens />
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Eve">
+          <Title>Eve</Title>
+          <TitleScreen>Wiki03Eve</TitleScreen>
+          <Screens>
+            <Screen>Wiki04Gilly</Screen>
+          </Screens>
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Kerbin">
+          <Title>Kerbin</Title>
+          <TitleScreen>Wiki05Kerbin</TitleScreen>
+          <Screens>
+            <Screen>Wiki06Mun</Screen>
+            <Screen>Wiki07Minmus</Screen>
+          </Screens>
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Duna">
+          <Title>Duna</Title>
+          <TitleScreen>Wiki08Duna</TitleScreen>
+          <Screens>
+            <Screen>Wiki09Ike</Screen>
+          </Screens>
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Edna">
+          <Title>Edna</Title>
+          <TitleScreen>Wiki10Edna</TitleScreen>
+          <Screens>
+            <Screen>Wiki11Dak</Screen>
+          </Screens>
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Dres">
+          <Title>Dres</Title>
+          <TitleScreen>Wiki12Dres</TitleScreen>
+          <Screens />
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Jool">
+          <Title>Jool</Title>
+          <TitleScreen>Wiki13Jool</TitleScreen>
+          <Screens>
+            <Screen>Wiki14Laythe</Screen>
+            <Screen>Wiki15Vall</Screen>
+            <Screen>Wiki16Tylo</Screen>
+            <Screen>Wiki17Bop</Screen>
+            <Screen>Wiki18Pol</Screen>
+          </Screens>
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Lindor">
+          <Title>Lindor</Title>
+          <TitleScreen>Wiki19Lindor</TitleScreen>
+          <Screens>
+            <Screen>Wiki20Krel</Screen>
+            <Screen>Wiki21Aden</Screen>
+            <Screen>Wiki22Huygen</Screen>
+            <Screen>Wiki23Riga</Screen>
+            <Screen>Wiki24Talos</Screen>
+          </Screens>
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Eeloo">
+          <Title>Eeloo</Title>
+          <TitleScreen>Wiki25Eeloo</TitleScreen>
+          <Screens>
+            <Screen>Wiki26Celes</Screen>
+            <Screen>Wiki27Tam</Screen>
+          </Screens>
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Hamek">
+          <Title>Hamek</Title>
+          <TitleScreen>Wiki28Hamek</TitleScreen>
+          <Screens />
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Nara">
+          <Title>Nara</Title>
+          <TitleScreen>Wiki29Nara</TitleScreen>
+          <Screens>
+            <Screen>Wiki30Amos</Screen>
+            <Screen>Wiki31Enon</Screen>
+            <Screen>Wiki32Prax</Screen>
+          </Screens>
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Grannus">
+          <Title>Grannus</Title>
+          <TitleScreen>WikiGEP01Grannus</TitleScreen>
+          <Screens />
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Taranis">
+          <Title>Taranis</Title>
+          <TitleScreen>WikiGEP02Taranis</TitleScreen>
+          <Screens />
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Toutatis">
+          <Title>Toutatis</Title>
+          <TitleScreen>WikiGEP03Toutatis</TitleScreen>
+          <Screens />
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Nodens">
+          <Title>Nodens</Title>
+          <TitleScreen>WikiGEP04Nodens</TitleScreen>
+          <Screens>
+            <Screen>WikiGEP05Belisama</Screen>
+          </Screens>
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Sucellus">
+          <Title>Sucellus</Title>
+          <TitleScreen>WikiGEP06Sucellus</TitleScreen>
+          <Screens>
+            <Screen>WikiGEP07Caireen</Screen>
+          </Screens>
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Sirona">
+          <Title>Sirona</Title>
+          <TitleScreen>WikiGEP08Sirona</TitleScreen>
+          <Screens>
+            <Screen>WikiGEP09Airmed</Screen>
+            <Screen>WikiGEP10Borvo</Screen>
+            <Screen>WikiGEP11Damona</Screen>
+          </Screens>
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Epona">
+          <Title>Epona</Title>
+          <TitleScreen>WikiGEP12Epona</TitleScreen>
+          <Screens>
+            <Screen>WikiGEP13Rosmerta</Screen>
+            <Screen>WikiGEP14RAB158E</Screen>
+          </Screens>
+          <Subcategories />
+        </Subcategory>
+        <Subcategory Name="Cernunnos">
+          <Title>Cernunnos</Title>
+          <TitleScreen>WikiGEP15Cernunnos</TitleScreen>
+          <Screens />
+          <Subcategories />
+        </Subcategory>
+      </Subcategories>
+    </Category>
+  </Categories>
+  <Screens>
+    <Screen Name="WikiGEP15Cernunnos">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/WikiGEP15Cernunnos.prefab</AssetPath>
+      <Title>Cernunnos</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="WikiGEP14RAB158E">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/WikiGEP14RAB158E.prefab</AssetPath>
+      <Title>RAB-58E</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="WikiGEP13Rosmerta">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/WikiGEP13Rosmerta.prefab</AssetPath>
+      <Title>Rosmerta</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="WikiGEP12Epona">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/WikiGEP12Epona.prefab</AssetPath>
+      <Title>Epona</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="WikiGEP11Damona">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/WikiGEP11Damona.prefab</AssetPath>
+      <Title>Damona</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="WikiGEP10Borvo">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/WikiGEP10Borvo.prefab</AssetPath>
+      <Title>Borvo</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="WikiGEP09Airmed">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/WikiGEP09Airmed.prefab</AssetPath>
+      <Title>Airmed</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="WikiGEP08Sirona">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/WikiGEP08Sirona.prefab</AssetPath>
+      <Title>Sirona</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="WikiGEP07Caireen">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/WikiGEP07Caireen.prefab</AssetPath>
+      <Title>Caireen</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="WikiGEP06Sucellus">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/WikiGEP06Sucellus.prefab</AssetPath>
+      <Title>Sucellus</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="WikiGEP05Belisama">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/WikiGEP05Belisama.prefab</AssetPath>
+      <Title>Belisama</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="WikiGEP04Nodens">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/WikiGEP04Nodens.prefab</AssetPath>
+      <Title>Nodens</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="WikiGEP03Toutatis">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/WikiGEP03Toutatis.prefab</AssetPath>
+      <Title>Toutatis</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="WikiGEP02Taranis">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/WikiGEP02Taranis.prefab</AssetPath>
+      <Title>Taranis</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="WikiGEP01Grannus">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/WikiGEP01Grannus.prefab</AssetPath>
+      <Title>Grannus</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki32Prax">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki32Prax.prefab</AssetPath>
+      <Title>Prax</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki31Enon">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki31Enon.prefab</AssetPath>
+      <Title>Enon</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki30Amos">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki30Amos.prefab</AssetPath>
+      <Title>Amos</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki29Nara">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki29Nara.prefab</AssetPath>
+      <Title>Nara</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki28Hamek">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki28Hamek.prefab</AssetPath>
+      <Title>Hamek</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki27Tam">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki27Tam.prefab</AssetPath>
+      <Title>Tam</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki26Celes">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki26Celes.prefab</AssetPath>
+      <Title>Celes</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki25Eeloo">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki25Eeloo.prefab</AssetPath>
+      <Title>Eeloo</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki24Talos">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki24Talos.prefab</AssetPath>
+      <Title>Talos</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki23Riga">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki23Riga.prefab</AssetPath>
+      <Title>Riga</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki22Huygen">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki22Huygen.prefab</AssetPath>
+      <Title>Huygen</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki21Aden">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki21Aden.prefab</AssetPath>
+      <Title>Aden</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki20Krel">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki20Krel.prefab</AssetPath>
+      <Title>Krel</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki19Lindor">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki19Lindor.prefab</AssetPath>
+      <Title>Lindor</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki18Pol">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki18Pol.prefab</AssetPath>
+      <Title>Pol</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki17Bop">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki17Bop.prefab</AssetPath>
+      <Title>Bop</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki16Tylo">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki16Tylo.prefab</AssetPath>
+      <Title>Tylo</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki15Vall">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki15Vall.prefab</AssetPath>
+      <Title>Vall</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki14Laythe">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki14Laythe.prefab</AssetPath>
+      <Title>Laythe</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki13Jool">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki13Jool.prefab</AssetPath>
+      <Title>Jool</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki12Dres">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki12Dres.prefab</AssetPath>
+      <Title>Dres</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki11Dak">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki11Dak.prefab</AssetPath>
+      <Title>Dak</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki10Edna">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki10Edna.prefab</AssetPath>
+      <Title>Edna</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki09Ike">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki09Ike.prefab</AssetPath>
+      <Title>Ike</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki08Duna">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki08Duna.prefab</AssetPath>
+      <Title>Duna</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki07Minmus">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki07Minmus.prefab</AssetPath>
+      <Title>Minmus</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki06Mun">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki06Mun.prefab</AssetPath>
+      <Title>Mun</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki05Kerbin">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki05Kerbin.prefab</AssetPath>
+      <Title>Kerbin</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki04Gilly">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki04Gilly.prefab</AssetPath>
+      <Title>Gilly</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki03Eve">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki03Eve.prefab</AssetPath>
+      <Title>Eve</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki02Moho">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki02Moho.prefab</AssetPath>
+      <Title>Moho</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki01Kerbol">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki01Kerbol.prefab</AssetPath>
+      <Title>Kerbol</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="Wiki00GEP">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/Wiki00GEP.prefab</AssetPath>
+      <Title>Planet Wiki</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="NotesGEP">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/NotesGEP.prefab</AssetPath>
+      <Title>Notes</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="DV01AntennaGEP">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/DV01AntennaGEP.prefab</AssetPath>
+      <Title>Antenna Ranges</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="DV00MapGEP">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/DV00MapGEP.prefab</AssetPath>
+      <Title>Grannus Delta-V Map</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+    <Screen Name="DV00Map">
+      <BundleName>gep</BundleName>
+      <AssetPath>Assets/_JNSQ-GEP/DV00Map.prefab</AssetPath>
+      <Title>Delta-V Map</Title>
+      <Background />
+      <Text />
+      <Tooltips />
+    </Screen>
+  </Screens>
+</KSPedia>
