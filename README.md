@@ -57,11 +57,13 @@ Tested on **KSP 1.12.x** with **JNSQ 0.10+** (and GEP for the JNSQ+GEP package).
 ## Repository layout
 
 ```
-Release/JNSQ/GameData/JNSQ_KSPedia/   jnsq.ksp + README.txt   (the "KSPedia for JNSQ" package)
-Release/GEP/GameData/JNSQ_KSPedia/    gep.ksp  + README.txt   (the "KSPedia for JNSQ+GEP" package)
+Release/JNSQ/GameData/JNSQ_KSPedia/   jnsq.ksp, .version, README.txt, LICENSE.txt   (the "KSPedia for JNSQ" package)
+Release/GEP/GameData/JNSQ_KSPedia/    gep.ksp,  .version, README.txt, LICENSE.txt   (the "KSPedia for JNSQ+GEP" package)
 UnityProject/                         Unity project that builds both bundles
 docs/images/                          images of this README
 sources/                              data tables and vector sources of the pages
+*.netkan                              CKAN metadata of the two packages
+CHANGELOG.md                          changes of each version
 ```
 
 ## Building from source
