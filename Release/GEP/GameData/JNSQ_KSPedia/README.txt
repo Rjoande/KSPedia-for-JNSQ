@@ -29,7 +29,7 @@ License
 -------
 KSPedia for JNSQ is released under the Creative Commons
 Attribution-NonCommercial-NoDerivatives 4.0 International license
-(CC BY-NC-ND 4.0, see LICENSE in the repository): share it with credit,
+(CC BY-NC-ND 4.0, full text in LICENSE.txt): share it with credit,
 for non-commercial purposes only, and do not distribute modified versions.
 
 Some page content is derived from third-party material, which remains under
