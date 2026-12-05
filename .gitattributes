@@ -74,6 +74,10 @@ Packages/packages-lock.json linguist-generated
 *.cubemap               lfs
 *.unitypackage          lfs
 
+# KSP asset bundles (KSPedia), tracked in Release/*/GameData
+*.ksp                   lfs
+
+
 # 3D models
 *.3dm                   lfs
 *.3ds                   lfs
