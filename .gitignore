@@ -1,7 +1,7 @@
 # Local workspace (not part of the repo)
 /CLAUDE.md
 /notes/
-/_legacy/
+/_archive/
 
 # Build output (the bundles are tracked in Release/*/GameData) and release zips
 /UnityProject/AssetBundles/
