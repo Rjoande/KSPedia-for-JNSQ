@@ -1,0 +1,26 @@
+spec_version: v1.4
+identifier: JNSQ-KSPedia
+name: KSPedia for JNSQ
+abstract: >-
+  KSPedia pages for the JNSQ planet pack: Delta-V map, antenna ranges and a
+  Planet Wiki page for every body. For JNSQ without GEP.
+author: Rjoande
+$kref: '#/ckan/github/Rjoande/KSPedia-for-JNSQ/asset_match/^JNSQ-KSPedia_v[0-9.]+\.zip$'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: '^[vV]?(?<version>.+)$'
+x_netkan_github:
+  prereleases: false
+license: CC-BY-NC-ND-4.0
+resources:
+  homepage: https://forum.kerbalspaceprogram.com/topic/229323-kspedia-112-kspedia-for-jnsqgep-delta-v-map-planetwiki/
+  repository: https://github.com/Rjoande/KSPedia-for-JNSQ
+tags:
+  - information
+depends:
+  - name: JNSQ
+    min_version: 0.10.0
+conflicts:
+  - name: JNSQ-GEP-KSPedia
+install:
+  - find: JNSQ_KSPedia
+    install_to: GameData
