@@ -1,0 +1,19 @@
+# Local workspace (not part of the repo)
+/CLAUDE.md
+/notes/
+/_legacy/
+
+# Build output and packages: distributed as release assets only
+*.ksp
+*.zip
+/UnityProject/AssetBundles/
+
+# Third-party assets: import them from their .unitypackage (see README)
+/UnityProject/Assets/PartTools/
+/UnityProject/Assets/PartTools.meta
+/UnityProject/Assets/Plugins/
+/UnityProject/Assets/Plugins.meta
+/UnityProject/Assets/SquadCore/
+/UnityProject/Assets/SquadCore.meta
+/UnityProject/Assets/TextMesh Pro/
+/UnityProject/Assets/TextMesh Pro.meta
