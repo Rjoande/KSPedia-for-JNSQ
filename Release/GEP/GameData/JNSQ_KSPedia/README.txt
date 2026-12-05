@@ -19,14 +19,32 @@ Install only one package: this one is for JNSQ+GEP; if you play JNSQ without GEP
 
 Tested on KSP 1.12.x with JNSQ 0.10+ and GEP.
 
+All figures are for JNSQ's 2.7x scale of the stock system; GEP figures
+assume GEP's own JNSQ rescale (GEP_Rescale, GEP bodies 2.5x).
+
 Source code, both packages and full documentation:
 https://github.com/Rjoande/KSPedia-for-JNSQ
 
 License
 -------
-CC0 1.0 Universal
+KSPedia for JNSQ is released under the Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International license
+(CC BY-NC-ND 4.0, see LICENSE in the repository): share it with credit,
+for non-commercial purposes only, and do not distribute modified versions.
+
+Some page content is derived from third-party material, which remains under
+its authors' licenses:
+- Delta-V maps: JNSQ (concept and calculations by OhioBob, artwork by
+  JadeOfMaar), CC BY-NC-ND 3.0; Grannus map from GEP (by OhioBob), adapted
+  for the JNSQ rescale, CC BY-NC-ND 4.0
+- Antenna Ranges chart: adapted from OhioBob's chart in JNSQ, CC BY-NC-ND 3.0
+- Planet images and body data: JNSQ (CC BY-NC-ND 3.0) and GEP (CC BY-NC-ND 4.0)
+
+OhioBob was reached upon the first release and had no objection to the
+adapted charts and maps.
 
 Credits to:
-- jandcando (original Planet Wiki)
-- OhioBob (original antenna distances)
+- jandcando (original Planetary Wiki)
+- OhioBob (original antenna distances, Delta-V map concept, GEP)
+- JadeOfMaar (Delta-V map artwork)
 - Team Galileo for JNSQ and GEP
