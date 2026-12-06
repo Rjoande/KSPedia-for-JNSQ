@@ -16,3 +16,6 @@
 /UnityProject/Assets/SquadCore.meta
 /UnityProject/Assets/TextMesh Pro/
 /UnityProject/Assets/TextMesh Pro.meta
+
+# release zip config for 000_MASTER/tools/make_release.py (local)
+release.json
