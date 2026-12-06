@@ -2,7 +2,7 @@
 
 Both packages, KSPedia for JNSQ (`jnsq.ksp`) and KSPedia for JNSQ+GEP (`gep.ksp`), share one version number.
 
-## [Unreleased] - 1.2.0
+## [Unreleased]
 
 ### Added
 - **Notes** page under Planet Wiki: how "Low Orbit", "Getting There" and "Escape Δv" are defined, and how the planet distances were computed.
@@ -21,11 +21,11 @@ Both packages, KSPedia for JNSQ (`jnsq.ksp`) and KSPedia for JNSQ+GEP (`gep.ksp`
 ### Changed
 - Zips now contain `GameData/JNSQ_KSPedia/`.
 
-## v1.1
+## v1.1.0
 
 ### Added
 - JNSQ+GEP package.
 
-## v1.0
+## v1.0.0
 
 - First release: Delta-V Map, Antenna Ranges and Planet Wiki for JNSQ.
