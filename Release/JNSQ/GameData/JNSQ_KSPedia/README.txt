@@ -24,6 +24,32 @@ All figures are for JNSQ's 2.7x scale of the stock system.
 Source code, both packages and full documentation:
 https://github.com/Rjoande/KSPedia-for-JNSQ
 
+Sending logs and screenshots
+----------------------------
+If a bug is hard to describe, files help more than words. Zip them and
+upload the archive here (no account needed):
+https://www.dropbox.com/request/3yix5g4b6kxagxwebn10
+
+Name the zip JNSQ-KSPedia_<issue number or forum nick>.zip (for example
+JNSQ-KSPedia_issue12.zip) and mention it in your issue or forum post.
+
+Useful files, in order of importance:
+- KSP.log, in the KSP folder
+- Player.log:
+  Windows: %USERPROFILE%\AppData\LocalLow\Squad\Kerbal Space Program\Player.log
+  Linux:   ~/.config/unity3d/Squad/Kerbal Space Program/Player.log
+  macOS:   ~/Library/Logs/Unity/Player.log
+- the list of files in GameData/JNSQ_KSPedia/ (a screenshot of the folder is fine)
+- screenshots of the KSPedia page (F1, saved in Screenshots/)
+
+Please reproduce the problem in a fresh game session first, then quit KSP
+before zipping, so the logs are complete.
+
+Privacy: logs contain the paths of your KSP install, which on Windows
+usually include your user name. Edit them out if you prefer; it does not
+affect the diagnosis. Dropbox asks for a name and an email before
+uploading: a nickname is fine. Files are deleted once the issue is closed.
+
 License
 -------
 KSPedia for JNSQ is released under the Creative Commons
