@@ -22,6 +22,8 @@ Each **Planet Wiki** page gathers what you need before a mission:
 - **Orbit and transfer:** orbital period and inclination, synchronous orbit altitude, Δv to escape or to get there, transfer phase angle;
 - **Surface:** gravity, Δv to take off, sidereal day, solar panel efficiency, number of biomes, lowest and highest points.
 
+A **Notes** page in the Planet Wiki explains how "Low Orbit", "Getting There" and "Escape Δv" are defined and how the planet distances were computed.
+
 No more guessing atmospheric limits or digging through configs: Duna’s upper edge, Kerbin’s thresholds and many other details are available directly in the game.
 
 > **Scale.** All figures are for JNSQ’s **2.7x** scale of the stock system. The GEP figures assume GEP’s own JNSQ rescale (the `GEP_Rescale` configs shipped with GEP, which enlarge the GEP bodies **2.5x**).
@@ -33,7 +35,7 @@ No more guessing atmospheric limits or digging through configs: Duna’s upper e
 | **KSPedia for JNSQ** | JNSQ alone | Delta-V Map, Antenna Ranges, Planet Wiki of the Kerbol system (Kerbol, 11 planets and their moons) |
 | **KSPedia for JNSQ+GEP** | JNSQ with GEP (Grannus Expansion Pack) | Everything above, plus the Grannus Delta-V Map, the Antenna Ranges chart extended to Grannus and the Planet Wiki pages of the GEP bodies |
 
-Both packages install into the same `GameData/JNSQ_KSPedia` folder. **Install only one of them**: using both at the same time is not supported.
+Both packages install into the same `GameData/JNSQ_KSPedia` folder. **Install only one of them**: using both at the same time is not supported. On CKAN the two packages conflict with each other, so CKAN installs only one.
 
 ### The GEP package
 
