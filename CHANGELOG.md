@@ -2,6 +2,12 @@
 
 Both packages, KSPedia for JNSQ (`jnsq.ksp`) and KSPedia for JNSQ+GEP (`gep.ksp`), share one version number.
 
+## v1.2.1
+
+### Fixed
+- Planet Wiki: wrong values on the Grannus (orbital and synodic period, sphere of influence, Δv to escape, radius), Taranis (surface gravity) and Edna (distance from Kerbin) pages.
+- JNSQ+GEP package: typos on the Notes page.
+
 ## v1.2.0
 
 ### Added
