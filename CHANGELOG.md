@@ -2,6 +2,16 @@
 
 Both packages, KSPedia for JNSQ (`jnsq.ksp`) and KSPedia for JNSQ+GEP (`gep.ksp`), share one version number.
 
+## v1.2.1
+
+### Changed
+- Planet Wiki: all min-max distances are now measured from surface to surface, as explained on the Notes pages.
+
+### Fixed
+- Planet Wiki: wrong values on the Grannus (orbital and synodic period, sphere of influence, Δv to escape, radius), Taranis (surface gravity) and Edna (distance from Kerbin) pages.
+- Planet Wiki: "Lenght" typo, footnotes without a matching field and minor layout fixes.
+- JNSQ+GEP package: typos on the Notes page, wrong unit on the Sirona page, Cernunnos distance labelled as from Kerbin instead of Nodens.
+
 ## v1.2.0
 
 ### Added
