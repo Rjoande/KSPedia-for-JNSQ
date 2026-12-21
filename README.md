@@ -66,6 +66,7 @@ docs/images/                          images of this README
 sources/                              data tables and vector sources of the pages
 *.netkan                              CKAN metadata of the two packages
 CHANGELOG.md                          changes of each version
+ROADMAP.md                            planned changes
 ```
 
 ## Building from source
