@@ -2,8 +2,6 @@
 
 [![Version](https://img.shields.io/github/v/release/Rjoande/KSPedia-for-JNSQ?include_prereleases&label=version&labelColor=1b2130&color=f2a541)](https://github.com/Rjoande/KSPedia-for-JNSQ/releases)
 
-# KSPedia for JNSQ
-
 *KSPedia for JNSQ* adds in-game reference pages for the JNSQ planet pack to the KSPedia, so you can plan your missions without leaving the game: Delta-V figures, antenna ranges and a wiki page for every body are one click away, in the VAB, at the space center or in flight.
 
 <p align="center">
