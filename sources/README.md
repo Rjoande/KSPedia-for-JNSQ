@@ -5,11 +5,12 @@ Working files behind the KSPedia pages. They are not needed to build the bundles
 | Folder | Contents |
 |---|---|
 | `data/` | Body data, see below |
-| `delta-v-map/` | Vector sources of the JNSQ Delta-V map (`JNSQ_DV-01.svg`, `JNSQ_DV-02.svg`), protractor-style map by OhioBob with artwork by JadeOfMaar |
 | `planet-wiki/` | Blank Planet Wiki page templates (`PlanetWiki-templates.psd`), one artboard per layout: `planet`, `planet_barren`, `moon`, `moonAtm` |
 | `antenna-ranges/` | Full-resolution Antenna Ranges chart for JNSQ (`JNSQAntennaRange.png`), adapted from OhioBob’s original |
 
 The Antenna Ranges chart for JNSQ+GEP is `UnityProject/Assets/slides/JNSQ-GEPAntennaRange.png`.
+
+The vector sources of the JNSQ Delta-V map (protractor-style map by OhioBob, artwork by JadeOfMaar) are not included here: they ship with the [JNSQ release](https://github.com/Galileo88/JNSQ).
 
 ## `data/`
 
